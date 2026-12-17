@@ -1,3 +1,4 @@
+<img width="1172" height="667" alt="Screenshot 2026-12-18 010428" src="https://github.com/user-attachments/assets/5270aa3d-3bf8-43e5-ac17-378e75c545d1" />
 # 🍕 Pizza Sales Analysis | SQL & Excel Dashboard
 
 ## 📌 Project Overview
